@@ -1,0 +1,21 @@
+{
+  "target_dir": "/dbt_project/workspace/worktree/target",
+  "fingerprints": {
+    "manifest.json": {
+      "size": 602583,
+      "modified_secs": 1797700796
+    },
+    "run_results.json": {
+      "size": 6152,
+      "modified_secs": 1797700796
+    },
+    "semantic_manifest.json": {
+      "size": 234,
+      "modified_secs": 1797700789
+    }
+  },
+  "write_source": "DirectWrite",
+  "context_dir": null,
+  "context_fingerprints": {},
+  "source_identity": null
+}

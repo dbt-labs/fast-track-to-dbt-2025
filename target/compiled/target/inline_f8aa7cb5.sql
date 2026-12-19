@@ -1,0 +1,1 @@
+select order_id, customer_id from dbt_learn.dbt_workshop_bblah_a6f145.fct_orders
