@@ -1,4 +1,31 @@
 {
-  "macro_spans": [],
+  "macro_spans": [
+    {
+      "macro_span": {
+        "start": {
+          "line": 7,
+          "col": 6,
+          "index": 88
+        },
+        "stop": {
+          "line": 7,
+          "col": 43,
+          "index": 125
+        }
+      },
+      "expanded_span": {
+        "start": {
+          "line": 7,
+          "col": 6,
+          "index": 88
+        },
+        "stop": {
+          "line": 7,
+          "col": 28,
+          "index": 110
+        }
+      }
+    }
+  ],
   "reclassify_spans": []
 }
