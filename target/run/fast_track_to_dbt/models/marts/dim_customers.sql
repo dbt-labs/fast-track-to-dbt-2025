@@ -1,13 +1,15 @@
 
-  create or replace   view dbt_learn.dbt_workshop_bblah_a6f145.dim_customers
   
-  
-  
-  
-  as (
     
 
-with customers as (
+
+
+create or replace transient  table dbt_learn.dbt_workshop_bblah_a6f145.dim_customers
+    
+    
+    
+    
+    as (with customers as (
 
     select
         customer_id,
@@ -63,5 +65,9 @@ final as (
 
 select * 
 from final
-  );
+    )
+;
 
+
+
+  

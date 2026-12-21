@@ -2,16 +2,16 @@
   "target_dir": "/dbt_project/workspace/worktree/target",
   "fingerprints": {
     "manifest.json": {
-      "size": 602856,
-      "modified_secs": 1797701846
-    },
-    "run_results.json": {
-      "size": 1341,
-      "modified_secs": 1797701846
+      "size": 603406,
+      "modified_secs": 1797868788
     },
     "semantic_manifest.json": {
       "size": 234,
-      "modified_secs": 1797701844
+      "modified_secs": 1797868783
+    },
+    "run_results.json": {
+      "size": 3647,
+      "modified_secs": 1797868788
     }
   },
   "write_source": "DirectWrite",
