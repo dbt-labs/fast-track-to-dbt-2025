@@ -27200,3 +27200,679 @@ Processed: 5 models
 Summary: 5 total | 2 error | 3 skipped
 16:02:25.346075 [debug]: Ignoring unsupported LSP notification
 16:06:23.366095 [debug]: Ignoring unsupported LSP notification
+==================== 2026-12-21T16:08:52.647325Z | 9ce94b39-15d4-4599-9c5d-c338f20f72ad ====================
+16:08:52.647389 [info ]: Started loading project
+16:08:52.647663 [info ]: Loading ~/.dbt/profiles.yml
+16:08:52.650253 [info ]: Finished loading project [  0.00s]
+==================== 2026-12-21T16:08:52.651319Z | fecbea96-0c67-48c9-b7e8-39a2f400fa95 ====================
+16:08:52.651353 [info ]: Started loading project
+16:08:52.651535 [info ]: Loading ~/.dbt/profiles.yml
+16:08:52.660470 [debug]:    Started loading packages
+16:08:52.661398 [debug]:     Loaded [  0.00s] packages
+16:08:52.662038 [info ]: Finished loading project [  0.01s]
+16:08:52.662218 [info ]: Started parsing (6 nodes)
+16:08:52.697318 [debug]:    Started building model nodes
+16:08:52.697331 [debug]: Finished parsing models/staging/_sources.yml [  0.00s]
+16:08:52.697356 [debug]:   Finished [  0.00s] building model nodes
+16:08:52.697473 [debug]:    Started building model nodes
+16:08:52.697513 [debug]:   Finished [  0.00s] building model nodes
+16:08:52.697943 [debug]:    Started resolving data tests
+16:08:52.697989 [debug]:   Finished [  0.00s] resolving data tests
+16:08:52.698141 [debug]:    Started resolving data tests
+16:08:52.698185 [debug]:   Finished [  0.00s] resolving data tests
+16:08:52.698299 [debug]: Finished parsing models/marts/customer_order_rankings.sql [  0.00s]
+16:08:52.698771 [debug]: Finished parsing models/marts/dim_customers.sql [  0.00s]
+16:08:52.699085 [debug]: Finished parsing models/marts/fct_orders.sql [  0.00s]
+16:08:52.699388 [debug]: Finished parsing models/staging/stg_customers.sql [  0.00s]
+16:08:52.699901 [debug]:    Started building model nodes
+16:08:52.701716 [debug]:   Finished [  0.00s] building model nodes
+16:08:52.702113 [debug]:    Started resolving data tests
+16:08:52.702142 [debug]:   Finished [  0.00s] resolving data tests
+16:08:52.702229 [debug]: Finished parsing models/staging/stg_orders.sql [  0.00s]
+16:08:52.703188 [debug]:    Started typechecking macros
+16:08:52.787450 [debug]:   Finished [  0.08s] typechecking macros
+16:08:52.788406 [info ]: Finished parsing [  0.13s] (6 nodes, 0 skipped, 0 errors)
+16:08:52.788585 [info ]: Cached model count updated: 5 models (estimate)
+16:08:52.788602 [info ]: Cached model count updated: 5 models (accurate)
+16:08:52.788646 [info ]: Started scheduling
+16:08:52.788679 [info ]: Finished scheduling [  0.00s]
+16:08:52.788690 [debug]: Compilation - 0 nodes selected: {}
+16:08:52.788710 [warn ]: [NoNodesForSelectionCriteria (dbt1092)]: The selection criterion '' does not match any enabled nodes
+16:08:52.788728 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+16:08:52.788737 [info ]: Started scheduling
+16:08:52.788782 [info ]: Finished scheduling [  0.00s]
+16:08:52.788842 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "RAW", schema: "JAFFLE_SHOP", table: "CUSTOMERS" }) and interval: None
+16:08:52.788852 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "RAW", schema: "JAFFLE_SHOP", table: "ORDERS" }) and interval: None
+16:08:52.789546 [info ]: Started building task graph
+16:08:52.789573 [info ]: Finished building task graph [  0.00s]
+16:08:52.796663 [info ]: Started scheduling
+16:08:52.796694 [info ]: Finished scheduling [  0.00s]
+16:08:52.796781 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 2 warnings for target 'default' [145ms]
+16:08:52.796854 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'default' [149ms]
+16:08:52.798391 [info ]: Cached model count updated: 5 models (accurate)
+16:08:53.576876 [info ]: Loading ~/.dbt/profiles.yml
+==================== 2026-12-21T16:08:53.776982Z | cd8f43f7-3494-4a44-a9a0-79b3a95e3e1c ====================
+16:08:53.777046 [info ]: Started loading project
+16:08:53.777320 [info ]: Loading ~/.dbt/profiles.yml
+16:08:53.779632 [info ]: Finished loading project [  0.00s]
+16:08:53.795643 [info ]: Cached model count updated: 5 models (estimate)
+16:08:53.795666 [info ]: Cached model count updated: 5 models (accurate)
+16:08:53.795696 [info ]: Started scheduling
+16:08:53.795789 [info ]: Finished scheduling [  0.00s]
+16:08:53.795808 [debug]: Compilation - 5 nodes selected: {"model.fast_track_to_dbt.customer_order_rankings", "model.fast_track_to_dbt.dim_customers", "model.fast_track_to_dbt.fct_orders", "model.fast_track_to_dbt.stg_customers", "model.fast_track_to_dbt.stg_orders"}
+16:08:53.797135 [info ]: Started building task graph
+16:08:53.797205 [info ]: Finished building task graph [  0.00s]
+16:08:53.801019 [info ]: Started rendering (5 nodes)
+16:08:53.801045 [info ]: Started model dbt_workshop_bblah_a6f145.stg_orders
+16:08:53.801055 [debug]: Started rendering model dbt_workshop_bblah_a6f145.stg_orders
+16:08:53.801074 [info ]: Started model dbt_workshop_bblah_a6f145.stg_customers
+16:08:53.801080 [debug]: Started rendering model dbt_workshop_bblah_a6f145.stg_customers
+16:08:53.801881 [debug]: Compiled SQL for node model.fast_track_to_dbt.stg_customers at target/.lsp/compiled/fast_track_to_dbt/models/staging/stg_customers.sql
+16:08:53.801892 [debug]: Compiled SQL for node model.fast_track_to_dbt.stg_orders at target/.lsp/compiled/fast_track_to_dbt/models/staging/stg_orders.sql
+16:08:53.802058 [debug]: Finished rendering [  0.00s] model dbt_workshop_bblah_a6f145.stg_customers [success]
+16:08:53.802139 [info ]: Started analyzing (5 nodes)
+16:08:53.802167 [debug]: Started analyzing model dbt_workshop_bblah_a6f145.stg_customers
+16:08:53.802221 [debug]: Finished rendering [  0.00s] model dbt_workshop_bblah_a6f145.stg_orders [success]
+16:08:53.802248 [debug]: Started analyzing model dbt_workshop_bblah_a6f145.stg_orders
+16:08:53.802855 [error]: [DbDriverFailed (dbt1308)]: [Snowflake] AdbcDatabaseNew: Go panicked, driver is in unknown state
+16:08:53.802922 [debug]: Finished analyzing [  0.00s] model dbt_workshop_bblah_a6f145.stg_orders [error]
+16:08:53.802942 [info ]:     Failed model dbt_workshop_bblah_a6f145.stg_orders (view) [1 of 5 in 0.00s]
+16:08:53.803028 [info ]: Started model dbt_workshop_bblah_a6f145.fct_orders
+16:08:53.803046 [debug]: Started rendering model dbt_workshop_bblah_a6f145.fct_orders
+16:08:53.803060 [debug]: Finished rendering [  0.00s] model dbt_workshop_bblah_a6f145.fct_orders [skipped]
+16:08:53.803075 [debug]: Started analyzing model dbt_workshop_bblah_a6f145.fct_orders
+16:08:53.803083 [debug]: Finished analyzing [  0.00s] model dbt_workshop_bblah_a6f145.fct_orders [skipped]
+16:08:53.803092 [info ]:    Skipped model dbt_workshop_bblah_a6f145.fct_orders (table) [3 of 5]
+16:08:53.803108 [error]: [DbDriverFailed (dbt1308)]: [Snowflake] AdbcDatabaseNew: Go panicked, driver is in unknown state
+16:08:53.803145 [debug]: Finished analyzing [  0.00s] model dbt_workshop_bblah_a6f145.stg_customers [error]
+16:08:53.803159 [info ]:     Failed model dbt_workshop_bblah_a6f145.stg_customers (view) [2 of 5 in 0.00s]
+16:08:53.803195 [info ]: Started model dbt_workshop_bblah_a6f145.dim_customers
+16:08:53.803206 [debug]: Started rendering model dbt_workshop_bblah_a6f145.dim_customers
+16:08:53.803231 [debug]: Finished rendering [  0.00s] model dbt_workshop_bblah_a6f145.dim_customers [skipped]
+16:08:53.803249 [debug]: Started analyzing model dbt_workshop_bblah_a6f145.dim_customers
+16:08:53.803266 [debug]: Finished analyzing [  0.00s] model dbt_workshop_bblah_a6f145.dim_customers [skipped]
+16:08:53.803271 [info ]:    Skipped model dbt_workshop_bblah_a6f145.dim_customers (table) [4 of 5]
+16:08:53.803293 [info ]: Started model dbt_workshop_bblah_a6f145.customer_order_rankings
+16:08:53.803302 [debug]: Started rendering model dbt_workshop_bblah_a6f145.customer_order_rankings
+16:08:53.803309 [debug]: Finished rendering [  0.00s] model dbt_workshop_bblah_a6f145.customer_order_rankings [skipped]
+16:08:53.803320 [info ]: Finished rendering [  0.00s] (5 nodes, 3 skipped, 0 errors)
+16:08:53.803330 [debug]: Started analyzing model dbt_workshop_bblah_a6f145.customer_order_rankings
+16:08:53.803357 [debug]: Finished analyzing [  0.00s] model dbt_workshop_bblah_a6f145.customer_order_rankings [skipped]
+16:08:53.803370 [info ]: Finished analyzing [  0.00s] (5 nodes, 3 skipped, 2 errors)
+16:08:53.803377 [info ]:    Skipped model dbt_workshop_bblah_a6f145.customer_order_rankings (table) [5 of 5]
+16:08:53.806527 [info ]: Started scheduling
+16:08:53.806565 [info ]: Finished scheduling [  0.00s]
+16:08:53.806648 [info ]: Cached model count updated: 5 models (accurate)
+16:08:53.806685 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 2 errors for target 'default' [29ms]
+Processed: 5 models
+Summary: 5 total | 2 error | 3 skipped
+==================== 2026-12-21T16:08:55.297304Z | 51bfb3ac-2ea4-4d79-a4f9-814e4e648cde ====================
+16:08:55.297368 [info ]: Started loading project
+16:08:55.297641 [info ]: Loading ~/.dbt/profiles.yml
+16:08:55.299787 [info ]: Finished loading project [  0.00s]
+16:08:55.314746 [info ]: Cached model count updated: 5 models (estimate)
+16:08:55.314770 [info ]: Cached model count updated: 5 models (accurate)
+16:08:55.314798 [info ]: Started scheduling
+16:08:55.314867 [info ]: Finished scheduling [  0.00s]
+16:08:55.314885 [debug]: Compilation - 5 nodes selected: {"model.fast_track_to_dbt.customer_order_rankings", "model.fast_track_to_dbt.dim_customers", "model.fast_track_to_dbt.fct_orders", "model.fast_track_to_dbt.stg_customers", "model.fast_track_to_dbt.stg_orders"}
+16:08:55.316100 [info ]: Started building task graph
+16:08:55.316164 [info ]: Finished building task graph [  0.00s]
+16:08:55.319983 [info ]: Started rendering (5 nodes)
+16:08:55.320006 [info ]: Started model dbt_workshop_bblah_a6f145.stg_orders
+16:08:55.320020 [debug]: Started rendering model dbt_workshop_bblah_a6f145.stg_orders
+16:08:55.320044 [info ]: Started model dbt_workshop_bblah_a6f145.stg_customers
+16:08:55.320052 [debug]: Started rendering model dbt_workshop_bblah_a6f145.stg_customers
+16:08:55.320298 [debug]: Compiled SQL for node model.fast_track_to_dbt.stg_customers at target/.lsp/compiled/fast_track_to_dbt/models/staging/stg_customers.sql
+16:08:55.320298 [debug]: Compiled SQL for node model.fast_track_to_dbt.stg_orders at target/.lsp/compiled/fast_track_to_dbt/models/staging/stg_orders.sql
+16:08:55.320415 [debug]: Finished rendering [  0.00s] model dbt_workshop_bblah_a6f145.stg_customers [success]
+16:08:55.320438 [info ]: Started analyzing (5 nodes)
+16:08:55.320443 [debug]: Started analyzing model dbt_workshop_bblah_a6f145.stg_customers
+16:08:55.320463 [debug]: Finished rendering [  0.00s] model dbt_workshop_bblah_a6f145.stg_orders [success]
+16:08:55.320472 [debug]: Started analyzing model dbt_workshop_bblah_a6f145.stg_orders
+16:08:55.320953 [error]: [DbDriverFailed (dbt1308)]: [Snowflake] AdbcDatabaseNew: Go panicked, driver is in unknown state
+16:08:55.321003 [debug]: Finished analyzing [  0.00s] model dbt_workshop_bblah_a6f145.stg_orders [error]
+16:08:55.321026 [info ]:     Failed model dbt_workshop_bblah_a6f145.stg_orders (view) [1 of 5 in 0.00s]
+16:08:55.321102 [info ]: Started model dbt_workshop_bblah_a6f145.fct_orders
+16:08:55.321121 [debug]: Started rendering model dbt_workshop_bblah_a6f145.fct_orders
+16:08:55.321142 [debug]: Finished rendering [  0.00s] model dbt_workshop_bblah_a6f145.fct_orders [skipped]
+16:08:55.321158 [debug]: Started analyzing model dbt_workshop_bblah_a6f145.fct_orders
+16:08:55.321176 [debug]: Finished analyzing [  0.00s] model dbt_workshop_bblah_a6f145.fct_orders [skipped]
+16:08:55.321188 [info ]:    Skipped model dbt_workshop_bblah_a6f145.fct_orders (table) [3 of 5]
+16:08:55.321205 [error]: [DbDriverFailed (dbt1308)]: [Snowflake] AdbcDatabaseNew: Go panicked, driver is in unknown state
+16:08:55.321234 [debug]: Finished analyzing [  0.00s] model dbt_workshop_bblah_a6f145.stg_customers [error]
+16:08:55.321247 [info ]:     Failed model dbt_workshop_bblah_a6f145.stg_customers (view) [2 of 5 in 0.00s]
+16:08:55.321276 [info ]: Started model dbt_workshop_bblah_a6f145.dim_customers
+16:08:55.321287 [debug]: Started rendering model dbt_workshop_bblah_a6f145.dim_customers
+16:08:55.321414 [debug]: Finished rendering [  0.00s] model dbt_workshop_bblah_a6f145.dim_customers [skipped]
+16:08:55.321428 [debug]: Started analyzing model dbt_workshop_bblah_a6f145.dim_customers
+16:08:55.321448 [debug]: Finished analyzing [  0.00s] model dbt_workshop_bblah_a6f145.dim_customers [skipped]
+16:08:55.321456 [info ]:    Skipped model dbt_workshop_bblah_a6f145.dim_customers (table) [4 of 5]
+16:08:55.321465 [info ]: Started model dbt_workshop_bblah_a6f145.customer_order_rankings
+16:08:55.321472 [debug]: Started rendering model dbt_workshop_bblah_a6f145.customer_order_rankings
+16:08:55.321480 [debug]: Finished rendering [  0.00s] model dbt_workshop_bblah_a6f145.customer_order_rankings [skipped]
+16:08:55.321489 [info ]: Finished rendering [  0.00s] (5 nodes, 3 skipped, 0 errors)
+16:08:55.321494 [debug]: Started analyzing model dbt_workshop_bblah_a6f145.customer_order_rankings
+16:08:55.321503 [debug]: Finished analyzing [  0.00s] model dbt_workshop_bblah_a6f145.customer_order_rankings [skipped]
+16:08:55.321510 [info ]: Finished analyzing [  0.00s] (5 nodes, 3 skipped, 2 errors)
+16:08:55.321519 [info ]:    Skipped model dbt_workshop_bblah_a6f145.customer_order_rankings (table) [5 of 5]
+16:08:55.324586 [info ]: Started scheduling
+16:08:55.324626 [info ]: Finished scheduling [  0.00s]
+16:08:55.324727 [info ]: Cached model count updated: 5 models (accurate)
+16:08:55.324768 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 2 errors for target 'default' [27ms]
+Processed: 5 models
+Summary: 5 total | 2 error | 3 skipped
+16:08:56.096084 [debug]: Ignoring unsupported LSP notification
+16:09:10.046061 [debug]: Ignoring unsupported LSP notification
+==================== 2026-12-21T16:09:31.541263Z | b3a5eee7-ac0d-43d6-a143-2ac1e0223ea3 ====================
+16:09:31.541336 [info ]: Started loading project
+16:09:31.541657 [info ]: Loading ~/.dbt/profiles.yml
+16:09:31.546245 [info ]: Started parsing (1 nodes)
+16:09:31.581130 [info ]: Finished loading project [  0.04s]
+16:09:31.581504 [debug]:    Started building model nodes
+16:09:31.581527 [debug]:   Finished [  0.00s] building model nodes
+16:09:31.581634 [debug]:    Started building model nodes
+16:09:31.581666 [debug]:   Finished [  0.00s] building model nodes
+16:09:31.582000 [debug]:    Started resolving data tests
+16:09:31.582010 [debug]:    Started building model nodes
+16:09:31.582042 [debug]:   Finished [  0.00s] resolving data tests
+16:09:31.582115 [debug]:    Started resolving data tests
+16:09:31.582170 [debug]:   Finished [  0.00s] resolving data tests
+16:09:31.582455 [debug]:   Finished [  0.00s] building model nodes
+16:09:31.582938 [debug]:    Started resolving data tests
+16:09:31.582968 [debug]:   Finished [  0.00s] resolving data tests
+16:09:31.583029 [debug]: Finished parsing models/marts/fct_orders.sql [  0.00s]
+16:09:31.583629 [debug]:    Started typechecking macros
+16:09:31.665597 [debug]:   Finished [  0.08s] typechecking macros
+16:09:31.666666 [info ]: Finished parsing [  0.12s] (1 nodes, 0 skipped, 0 errors)
+16:09:31.668040 [info ]: Cached model count updated: 5 models (estimate)
+16:09:31.668058 [info ]: Cached model count updated: 5 models (accurate)
+16:09:31.668083 [info ]: Started scheduling
+16:09:31.668145 [info ]: Finished scheduling [  0.00s]
+16:09:31.668161 [debug]: Compilation - 2 nodes selected: {"model.fast_track_to_dbt.fct_orders", "model.fast_track_to_dbt.stg_orders"}
+16:09:31.668906 [info ]: Started building task graph
+16:09:31.668958 [info ]: Finished building task graph [  0.00s]
+16:09:31.672628 [info ]: Started rendering (2 nodes)
+16:09:31.672652 [info ]: Started model dbt_workshop_bblah_a6f145.stg_orders
+16:09:31.672664 [debug]: Started rendering model dbt_workshop_bblah_a6f145.stg_orders
+16:09:31.672962 [debug]: Compiled SQL for node model.fast_track_to_dbt.stg_orders at target/.lsp/compiled/fast_track_to_dbt/models/staging/stg_orders.sql
+16:09:31.673082 [debug]: Finished rendering [  0.00s] model dbt_workshop_bblah_a6f145.stg_orders [success]
+16:09:31.673149 [info ]: Started analyzing (2 nodes)
+16:09:31.673165 [debug]: Started analyzing model dbt_workshop_bblah_a6f145.stg_orders
+16:09:31.673683 [error]: [DbDriverFailed (dbt1308)]: [Snowflake] AdbcDatabaseNew: Go panicked, driver is in unknown state
+16:09:31.673723 [debug]: Finished analyzing [  0.00s] model dbt_workshop_bblah_a6f145.stg_orders [error]
+16:09:31.673737 [info ]:     Failed model dbt_workshop_bblah_a6f145.stg_orders (view) [1 of 2 in 0.00s]
+16:09:31.673771 [info ]: Started model dbt_workshop_bblah_a6f145.fct_orders
+16:09:31.673783 [debug]: Started rendering model dbt_workshop_bblah_a6f145.fct_orders
+16:09:31.673793 [debug]: Finished rendering [  0.00s] model dbt_workshop_bblah_a6f145.fct_orders [skipped]
+16:09:31.673806 [info ]: Finished rendering [  0.00s] (2 nodes, 1 skipped, 0 errors)
+16:09:31.673812 [debug]: Started analyzing model dbt_workshop_bblah_a6f145.fct_orders
+16:09:31.673820 [debug]: Finished analyzing [  0.00s] model dbt_workshop_bblah_a6f145.fct_orders [skipped]
+16:09:31.673824 [info ]: Finished analyzing [  0.00s] (2 nodes, 1 skipped, 1 errors)
+16:09:31.673851 [info ]:    Skipped model dbt_workshop_bblah_a6f145.fct_orders (table) [2 of 2]
+16:09:31.677016 [info ]: Started scheduling
+16:09:31.677133 [info ]: Finished scheduling [  0.00s]
+16:09:31.677842 [info ]: Cached model count updated: 5 models (accurate)
+16:09:31.677923 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 1 error for target 'default' [136ms]
+Processed: 2 models
+Summary: 2 total | 1 error | 1 skipped
+==================== 2026-12-21T16:09:33.097366Z | 0d3a9c15-62b5-43f1-bf95-8a4fb38d9d4f ====================
+16:09:33.097422 [info ]: Started loading project
+16:09:33.097704 [info ]: Loading ~/.dbt/profiles.yml
+16:09:33.100194 [info ]: Finished loading project [  0.00s]
+16:09:33.114915 [info ]: Cached model count updated: 5 models (estimate)
+16:09:33.114935 [info ]: Cached model count updated: 5 models (accurate)
+16:09:33.114957 [info ]: Started scheduling
+16:09:33.115025 [info ]: Finished scheduling [  0.00s]
+16:09:33.115040 [debug]: Compilation - 5 nodes selected: {"model.fast_track_to_dbt.customer_order_rankings", "model.fast_track_to_dbt.dim_customers", "model.fast_track_to_dbt.fct_orders", "model.fast_track_to_dbt.stg_customers", "model.fast_track_to_dbt.stg_orders"}
+16:09:33.115909 [info ]: Started building task graph
+16:09:33.116011 [info ]: Finished building task graph [  0.00s]
+16:09:33.119680 [info ]: Started rendering (5 nodes)
+16:09:33.119699 [info ]: Started model dbt_workshop_bblah_a6f145.stg_orders
+16:09:33.119712 [debug]: Started rendering model dbt_workshop_bblah_a6f145.stg_orders
+16:09:33.119730 [info ]: Started model dbt_workshop_bblah_a6f145.stg_customers
+16:09:33.119738 [debug]: Started rendering model dbt_workshop_bblah_a6f145.stg_customers
+16:09:33.119987 [debug]: Compiled SQL for node model.fast_track_to_dbt.stg_orders at target/.lsp/compiled/fast_track_to_dbt/models/staging/stg_orders.sql
+16:09:33.120086 [debug]: Finished rendering [  0.00s] model dbt_workshop_bblah_a6f145.stg_orders [success]
+16:09:33.120117 [info ]: Started analyzing (5 nodes)
+16:09:33.120130 [debug]: Started analyzing model dbt_workshop_bblah_a6f145.stg_orders
+16:09:33.120133 [debug]: Compiled SQL for node model.fast_track_to_dbt.stg_customers at target/.lsp/compiled/fast_track_to_dbt/models/staging/stg_customers.sql
+16:09:33.120238 [debug]: Finished rendering [  0.00s] model dbt_workshop_bblah_a6f145.stg_customers [success]
+16:09:33.120266 [debug]: Started analyzing model dbt_workshop_bblah_a6f145.stg_customers
+16:09:33.120591 [error]: [DbDriverFailed (dbt1308)]: [Snowflake] AdbcDatabaseNew: Go panicked, driver is in unknown state
+16:09:33.120640 [debug]: Finished analyzing [  0.00s] model dbt_workshop_bblah_a6f145.stg_orders [error]
+16:09:33.120659 [info ]:     Failed model dbt_workshop_bblah_a6f145.stg_orders (view) [1 of 5 in 0.00s]
+16:09:33.120717 [info ]: Started model dbt_workshop_bblah_a6f145.fct_orders
+16:09:33.120737 [debug]: Started rendering model dbt_workshop_bblah_a6f145.fct_orders
+16:09:33.120755 [debug]: Finished rendering [  0.00s] model dbt_workshop_bblah_a6f145.fct_orders [skipped]
+16:09:33.120769 [debug]: Started analyzing model dbt_workshop_bblah_a6f145.fct_orders
+16:09:33.120778 [debug]: Finished analyzing [  0.00s] model dbt_workshop_bblah_a6f145.fct_orders [skipped]
+16:09:33.120786 [info ]:    Skipped model dbt_workshop_bblah_a6f145.fct_orders (table) [3 of 5]
+16:09:33.120800 [error]: [DbDriverFailed (dbt1308)]: [Snowflake] AdbcDatabaseNew: Go panicked, driver is in unknown state
+16:09:33.120823 [debug]: Finished analyzing [  0.00s] model dbt_workshop_bblah_a6f145.stg_customers [error]
+16:09:33.120836 [info ]:     Failed model dbt_workshop_bblah_a6f145.stg_customers (view) [2 of 5 in 0.00s]
+16:09:33.120858 [info ]: Started model dbt_workshop_bblah_a6f145.dim_customers
+16:09:33.120866 [debug]: Started rendering model dbt_workshop_bblah_a6f145.dim_customers
+16:09:33.120889 [debug]: Finished rendering [  0.00s] model dbt_workshop_bblah_a6f145.dim_customers [skipped]
+16:09:33.120903 [debug]: Started analyzing model dbt_workshop_bblah_a6f145.dim_customers
+16:09:33.120918 [debug]: Finished analyzing [  0.00s] model dbt_workshop_bblah_a6f145.dim_customers [skipped]
+16:09:33.120925 [info ]:    Skipped model dbt_workshop_bblah_a6f145.dim_customers (table) [4 of 5]
+16:09:33.120940 [info ]: Started model dbt_workshop_bblah_a6f145.customer_order_rankings
+16:09:33.120950 [debug]: Started rendering model dbt_workshop_bblah_a6f145.customer_order_rankings
+16:09:33.120961 [debug]: Finished rendering [  0.00s] model dbt_workshop_bblah_a6f145.customer_order_rankings [skipped]
+16:09:33.120970 [info ]: Finished rendering [  0.00s] (5 nodes, 3 skipped, 0 errors)
+16:09:33.120978 [debug]: Started analyzing model dbt_workshop_bblah_a6f145.customer_order_rankings
+16:09:33.120990 [debug]: Finished analyzing [  0.00s] model dbt_workshop_bblah_a6f145.customer_order_rankings [skipped]
+16:09:33.120999 [info ]: Finished analyzing [  0.00s] (5 nodes, 3 skipped, 2 errors)
+16:09:33.121004 [info ]:    Skipped model dbt_workshop_bblah_a6f145.customer_order_rankings (table) [5 of 5]
+16:09:33.123877 [info ]: Started scheduling
+16:09:33.123910 [info ]: Finished scheduling [  0.00s]
+16:09:33.124057 [info ]: Cached model count updated: 5 models (accurate)
+16:09:33.124089 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 2 errors for target 'default' [26ms]
+Processed: 5 models
+Summary: 5 total | 2 error | 3 skipped
+16:10:58.676129 [debug]: Ignoring unsupported LSP notification
+16:11:01.616062 [debug]: Ignoring unsupported LSP notification
+16:11:21.136267 [debug]: Ignoring unsupported LSP notification
+16:13:29.666450 [debug]: Ignoring unsupported LSP notification
+16:15:09.536090 [debug]: Ignoring unsupported LSP notification
+16:15:28.076071 [debug]: Ignoring unsupported LSP notification
+16:15:28.786078 [debug]: Ignoring unsupported LSP notification
+16:15:29.776094 [debug]: Ignoring unsupported LSP notification
+==================== 2026-12-21T16:16:27.527155Z | 24e1940d-2d7d-4cf6-813b-5cd0821b4c21 ====================
+16:16:27.527236 [info ]: Started loading project
+16:16:27.527577 [info ]: Loading ~/.dbt/profiles.yml
+16:16:27.530280 [info ]: Finished loading project [  0.00s]
+==================== 2026-12-21T16:16:27.531380Z | b3fc092f-2ba7-426b-a55f-d15117ce8e8b ====================
+16:16:27.531417 [info ]: Started loading project
+16:16:27.531600 [info ]: Loading ~/.dbt/profiles.yml
+16:16:27.540916 [debug]:    Started loading packages
+16:16:27.541724 [debug]:     Loaded [  0.00s] packages
+16:16:27.542375 [info ]: Finished loading project [  0.01s]
+16:16:27.542537 [info ]: Started parsing (6 nodes)
+16:16:27.566636 [debug]: Finished parsing models/staging/_sources.yml [  0.00s]
+16:16:27.566922 [debug]:    Started building model nodes
+16:16:27.566952 [debug]:   Finished [  0.00s] building model nodes
+16:16:27.567027 [debug]:    Started building model nodes
+16:16:27.567049 [debug]:   Finished [  0.00s] building model nodes
+16:16:27.567463 [debug]: Finished parsing models/marts/customer_order_rankings.sql [  0.00s]
+16:16:27.567556 [debug]:    Started resolving data tests
+16:16:27.567599 [debug]:   Finished [  0.00s] resolving data tests
+16:16:27.567624 [debug]:    Started resolving data tests
+16:16:27.567652 [debug]:   Finished [  0.00s] resolving data tests
+16:16:27.568004 [debug]: Finished parsing models/marts/dim_customers.sql [  0.00s]
+16:16:27.568278 [debug]: Finished parsing models/marts/fct_orders.sql [  0.00s]
+16:16:27.568608 [debug]: Finished parsing models/staging/stg_customers.sql [  0.00s]
+16:16:27.568893 [debug]:    Started building model nodes
+16:16:27.570525 [debug]:   Finished [  0.00s] building model nodes
+16:16:27.570881 [debug]:    Started resolving data tests
+16:16:27.570905 [debug]:   Finished [  0.00s] resolving data tests
+16:16:27.570963 [debug]: Finished parsing models/staging/stg_orders.sql [  0.00s]
+16:16:27.571350 [debug]:    Started typechecking macros
+16:16:27.661253 [debug]:   Finished [  0.09s] typechecking macros
+16:16:27.661365 [error]: [DependencyNotFound (dbt1048)]: Source 'Jaffle_shop.customers' not found in project. Searched for 'fast_track_to_dbt.Jaffle_shop.customers, Jaffle_shop.customers'
+  --> models/staging/stg_customers.sql:6:6
+16:16:27.662183 [info ]: Finished parsing [  0.12s] (6 nodes, 0 skipped, 0 errors)
+16:16:27.662361 [info ]: Cached model count updated: 5 models (estimate)
+16:16:27.662375 [info ]: Cached model count updated: 5 models (accurate)
+16:16:27.662397 [info ]: Started scheduling
+16:16:27.662453 [info ]: Finished scheduling [  0.00s]
+16:16:27.662468 [debug]: Compilation - 1 nodes selected: {"model.fast_track_to_dbt.stg_customers"}
+16:16:27.662487 [info ]: Started scheduling
+16:16:27.662525 [info ]: Finished scheduling [  0.00s]
+16:16:27.662584 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "RAW", schema: "JAFFLE_SHOP", table: "ORDERS" }) and interval: None
+16:16:27.663260 [info ]: Started building task graph
+16:16:27.663298 [info ]: Finished building task graph [  0.00s]
+16:16:27.667070 [info ]: Started rendering (1 nodes)
+16:16:27.667092 [info ]: Started model dbt_workshop_bblah_a6f145.stg_customers
+16:16:27.667103 [debug]: Started rendering model dbt_workshop_bblah_a6f145.stg_customers
+16:16:27.667723 [error]: [JinjaError (dbt1501)]: Failed to render SQL not a key type: Source not found for source name: Jaffle_shop, table name: customers
+(in models/staging/stg_customers.sql:6:6)
+  --> models/staging/stg_customers.sql:6:6
+16:16:27.667757 [debug]: Finished rendering [  0.00s] model dbt_workshop_bblah_a6f145.stg_customers [error]
+16:16:27.667771 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 1 errors)
+16:16:27.667788 [info ]: Started analyzing (1 nodes)
+16:16:27.667798 [debug]: Started analyzing model dbt_workshop_bblah_a6f145.stg_customers
+16:16:27.667811 [debug]: Finished analyzing [  0.00s] model dbt_workshop_bblah_a6f145.stg_customers [skipped]
+16:16:27.667820 [info ]: Finished analyzing [  0.00s] (1 nodes, 1 skipped, 0 errors)
+16:16:27.667824 [info ]:     Failed model dbt_workshop_bblah_a6f145.stg_customers (view) [1 of 1 in 0.00s]
+16:16:27.671086 [info ]: Started scheduling
+16:16:27.671121 [info ]: Finished scheduling [  0.00s]
+16:16:27.671215 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 2 errors for target 'default' [139ms]
+Processed: 1 model
+Summary: 1 total | 1 error
+16:16:27.671293 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'default' [144ms]
+16:16:27.671342 [info ]: Cached model count updated: 5 models (accurate)
+==================== 2026-12-21T16:16:29.347588Z | 99147088-ece4-4b7c-84c9-32afabdea011 ====================
+16:16:29.347652 [info ]: Started loading project
+16:16:29.347924 [info ]: Loading ~/.dbt/profiles.yml
+16:16:29.350433 [info ]: Finished loading project [  0.00s]
+16:16:29.365163 [info ]: Cached model count updated: 5 models (estimate)
+16:16:29.365186 [info ]: Cached model count updated: 5 models (accurate)
+16:16:29.365210 [info ]: Started scheduling
+16:16:29.365278 [info ]: Finished scheduling [  0.00s]
+16:16:29.365295 [debug]: Compilation - 5 nodes selected: {"model.fast_track_to_dbt.customer_order_rankings", "model.fast_track_to_dbt.dim_customers", "model.fast_track_to_dbt.fct_orders", "model.fast_track_to_dbt.stg_customers", "model.fast_track_to_dbt.stg_orders"}
+16:16:29.366439 [info ]: Started building task graph
+16:16:29.366507 [info ]: Finished building task graph [  0.00s]
+16:16:29.370363 [info ]: Started rendering (5 nodes)
+16:16:29.370387 [info ]: Started model dbt_workshop_bblah_a6f145.stg_orders
+16:16:29.370404 [debug]: Started rendering model dbt_workshop_bblah_a6f145.stg_orders
+16:16:29.370466 [info ]: Started model dbt_workshop_bblah_a6f145.stg_customers
+16:16:29.370479 [debug]: Started rendering model dbt_workshop_bblah_a6f145.stg_customers
+16:16:29.371026 [error]: [JinjaError (dbt1501)]: Failed to render SQL not a key type: Source not found for source name: Jaffle_shop, table name: customers
+(in models/staging/stg_customers.sql:6:6)
+  --> models/staging/stg_customers.sql:6:6
+16:16:29.371080 [debug]: Finished rendering [  0.00s] model dbt_workshop_bblah_a6f145.stg_customers [error]
+16:16:29.371134 [info ]: Started analyzing (5 nodes)
+16:16:29.371150 [debug]: Started analyzing model dbt_workshop_bblah_a6f145.stg_customers
+16:16:29.371177 [debug]: Finished analyzing [  0.00s] model dbt_workshop_bblah_a6f145.stg_customers [skipped]
+16:16:29.371195 [info ]:     Failed model dbt_workshop_bblah_a6f145.stg_customers (view) [2 of 5 in 0.00s]
+16:16:29.371199 [debug]: Compiled SQL for node model.fast_track_to_dbt.stg_orders at target/.lsp/compiled/fast_track_to_dbt/models/staging/stg_orders.sql
+16:16:29.371260 [debug]: Finished rendering [  0.00s] model dbt_workshop_bblah_a6f145.stg_orders [success]
+16:16:29.371280 [debug]: Started analyzing model dbt_workshop_bblah_a6f145.stg_orders
+16:16:29.371792 [error]: [DbDriverFailed (dbt1308)]: [Snowflake] AdbcDatabaseNew: Go panicked, driver is in unknown state
+16:16:29.371844 [debug]: Finished analyzing [  0.00s] model dbt_workshop_bblah_a6f145.stg_orders [error]
+16:16:29.371862 [info ]:     Failed model dbt_workshop_bblah_a6f145.stg_orders (view) [1 of 5 in 0.00s]
+16:16:29.371913 [info ]: Started model dbt_workshop_bblah_a6f145.fct_orders
+16:16:29.371927 [debug]: Started rendering model dbt_workshop_bblah_a6f145.fct_orders
+16:16:29.371946 [debug]: Finished rendering [  0.00s] model dbt_workshop_bblah_a6f145.fct_orders [skipped]
+16:16:29.371956 [debug]: Started analyzing model dbt_workshop_bblah_a6f145.fct_orders
+16:16:29.371981 [debug]: Finished analyzing [  0.00s] model dbt_workshop_bblah_a6f145.fct_orders [skipped]
+16:16:29.371988 [info ]:    Skipped model dbt_workshop_bblah_a6f145.fct_orders (table) [3 of 5]
+16:16:29.372011 [info ]: Started model dbt_workshop_bblah_a6f145.dim_customers
+16:16:29.372024 [debug]: Started rendering model dbt_workshop_bblah_a6f145.dim_customers
+16:16:29.372032 [debug]: Finished rendering [  0.00s] model dbt_workshop_bblah_a6f145.dim_customers [skipped]
+16:16:29.372049 [debug]: Started analyzing model dbt_workshop_bblah_a6f145.dim_customers
+16:16:29.372058 [debug]: Finished analyzing [  0.00s] model dbt_workshop_bblah_a6f145.dim_customers [skipped]
+16:16:29.372071 [info ]:    Skipped model dbt_workshop_bblah_a6f145.dim_customers (table) [4 of 5]
+16:16:29.372081 [info ]: Started model dbt_workshop_bblah_a6f145.customer_order_rankings
+16:16:29.372092 [debug]: Started rendering model dbt_workshop_bblah_a6f145.customer_order_rankings
+16:16:29.372099 [debug]: Finished rendering [  0.00s] model dbt_workshop_bblah_a6f145.customer_order_rankings [skipped]
+16:16:29.372109 [info ]: Finished rendering [  0.00s] (5 nodes, 3 skipped, 1 errors)
+16:16:29.372121 [debug]: Started analyzing model dbt_workshop_bblah_a6f145.customer_order_rankings
+16:16:29.372130 [debug]: Finished analyzing [  0.00s] model dbt_workshop_bblah_a6f145.customer_order_rankings [skipped]
+16:16:29.372141 [info ]: Finished analyzing [  0.00s] (5 nodes, 4 skipped, 1 errors)
+16:16:29.372145 [info ]:    Skipped model dbt_workshop_bblah_a6f145.customer_order_rankings (table) [5 of 5]
+16:16:29.375359 [info ]: Started scheduling
+16:16:29.375399 [info ]: Finished scheduling [  0.00s]
+16:16:29.375699 [info ]: Cached model count updated: 5 models (accurate)
+16:16:29.375697 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 2 errors for target 'default' [28ms]
+Processed: 5 models
+Summary: 5 total | 2 error | 3 skipped
+16:16:55.306301 [debug]: Ignoring unsupported LSP notification
+16:16:55.466284 [debug]: Ignoring unsupported LSP notification
+16:17:28.826069 [debug]: Ignoring unsupported LSP notification
+==================== 2026-12-21T16:17:54.034046Z | c3a3da17-9819-4518-be78-b5a88b9509e7 ====================
+16:17:54.034111 [info ]: Started loading project
+16:17:54.034381 [info ]: Loading ~/.dbt/profiles.yml
+16:17:54.036811 [info ]: Finished loading project [  0.00s]
+==================== 2026-12-21T16:17:54.037800Z | 2ee23ae6-7fad-4ff5-90f4-de403907da94 ====================
+16:17:54.037839 [info ]: Started loading project
+16:17:54.038032 [info ]: Loading ~/.dbt/profiles.yml
+16:17:54.047288 [debug]:    Started loading packages
+16:17:54.048251 [debug]:     Loaded [  0.00s] packages
+16:17:54.049144 [info ]: Finished loading project [  0.01s]
+16:17:54.049367 [info ]: Started parsing (6 nodes)
+16:17:54.073929 [debug]: Finished parsing models/staging/_sources.yml [  0.00s]
+16:17:54.074173 [debug]:    Started building model nodes
+16:17:54.074173 [debug]:    Started building model nodes
+16:17:54.074219 [debug]:   Finished [  0.00s] building model nodes
+16:17:54.074239 [debug]:   Finished [  0.00s] building model nodes
+16:17:54.074712 [debug]:    Started resolving data tests
+16:17:54.074734 [debug]:    Started resolving data tests
+16:17:54.074755 [debug]:   Finished [  0.00s] resolving data tests
+16:17:54.074779 [debug]: Finished parsing models/marts/customer_order_rankings.sql [  0.00s]
+16:17:54.074783 [debug]:   Finished [  0.00s] resolving data tests
+16:17:54.075084 [debug]: Finished parsing models/marts/dim_customers.sql [  0.00s]
+16:17:54.075365 [debug]: Finished parsing models/marts/fct_orders.sql [  0.00s]
+16:17:54.075632 [debug]: Finished parsing models/staging/stg_customers.sql [  0.00s]
+16:17:54.075843 [debug]:    Started building model nodes
+16:17:54.077479 [debug]:   Finished [  0.00s] building model nodes
+16:17:54.077862 [debug]:    Started resolving data tests
+16:17:54.077886 [debug]:   Finished [  0.00s] resolving data tests
+16:17:54.077973 [debug]: Finished parsing models/staging/stg_orders.sql [  0.00s]
+16:17:54.078609 [debug]:    Started typechecking macros
+16:17:54.163496 [debug]:   Finished [  0.08s] typechecking macros
+16:17:54.163586 [error]: [DependencyNotFound (dbt1048)]: Source 'Jaffle_shop.customer' not found in project. Searched for 'fast_track_to_dbt.Jaffle_shop.customer, Jaffle_shop.customer'
+  --> models/staging/stg_customers.sql:6:6
+16:17:54.164470 [info ]: Finished parsing [  0.12s] (6 nodes, 0 skipped, 0 errors)
+16:17:54.164638 [info ]: Cached model count updated: 5 models (estimate)
+16:17:54.164663 [info ]: Cached model count updated: 5 models (accurate)
+16:17:54.164686 [info ]: Started scheduling
+16:17:54.164739 [info ]: Finished scheduling [  0.00s]
+16:17:54.164751 [debug]: Compilation - 1 nodes selected: {"model.fast_track_to_dbt.stg_customers"}
+16:17:54.164772 [info ]: Started scheduling
+16:17:54.164809 [info ]: Finished scheduling [  0.00s]
+16:17:54.164865 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "RAW", schema: "JAFFLE_SHOP", table: "ORDERS" }) and interval: None
+16:17:54.165697 [info ]: Started building task graph
+16:17:54.165735 [info ]: Finished building task graph [  0.00s]
+16:17:54.169488 [info ]: Started rendering (1 nodes)
+16:17:54.169511 [info ]: Started model dbt_workshop_bblah_a6f145.stg_customers
+16:17:54.169527 [debug]: Started rendering model dbt_workshop_bblah_a6f145.stg_customers
+16:17:54.170201 [error]: [JinjaError (dbt1501)]: Failed to render SQL not a key type: Source not found for source name: Jaffle_shop, table name: customer
+(in models/staging/stg_customers.sql:6:6)
+  --> models/staging/stg_customers.sql:6:6
+16:17:54.170280 [debug]: Finished rendering [  0.00s] model dbt_workshop_bblah_a6f145.stg_customers [error]
+16:17:54.170308 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 1 errors)
+16:17:54.170341 [info ]: Started analyzing (1 nodes)
+16:17:54.170356 [debug]: Started analyzing model dbt_workshop_bblah_a6f145.stg_customers
+16:17:54.170382 [debug]: Finished analyzing [  0.00s] model dbt_workshop_bblah_a6f145.stg_customers [skipped]
+16:17:54.170395 [info ]: Finished analyzing [  0.00s] (1 nodes, 1 skipped, 0 errors)
+16:17:54.170402 [info ]:     Failed model dbt_workshop_bblah_a6f145.stg_customers (view) [1 of 1 in 0.00s]
+16:17:54.176442 [info ]: Started scheduling
+16:17:54.176491 [info ]: Finished scheduling [  0.00s]
+16:17:54.176598 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 2 errors for target 'default' [138ms]
+Processed: 1 model
+Summary: 1 total | 1 error
+16:17:54.176684 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'default' [142ms]
+16:17:54.176757 [info ]: Cached model count updated: 5 models (accurate)
+==================== 2026-12-21T16:17:55.657223Z | 27e706e8-3bf9-483d-af56-71c4552f0217 ====================
+16:17:55.657287 [info ]: Started loading project
+16:17:55.657582 [info ]: Loading ~/.dbt/profiles.yml
+16:17:55.660189 [info ]: Finished loading project [  0.00s]
+16:17:55.679155 [info ]: Cached model count updated: 5 models (estimate)
+16:17:55.679190 [info ]: Cached model count updated: 5 models (accurate)
+16:17:55.679220 [info ]: Started scheduling
+16:17:55.679293 [info ]: Finished scheduling [  0.00s]
+16:17:55.679314 [debug]: Compilation - 5 nodes selected: {"model.fast_track_to_dbt.customer_order_rankings", "model.fast_track_to_dbt.dim_customers", "model.fast_track_to_dbt.fct_orders", "model.fast_track_to_dbt.stg_customers", "model.fast_track_to_dbt.stg_orders"}
+16:17:55.680984 [info ]: Started building task graph
+16:17:55.681056 [info ]: Finished building task graph [  0.00s]
+16:17:55.685225 [info ]: Started rendering (5 nodes)
+16:17:55.685265 [info ]: Started model dbt_workshop_bblah_a6f145.stg_orders
+16:17:55.685286 [debug]: Started rendering model dbt_workshop_bblah_a6f145.stg_orders
+16:17:55.685319 [info ]: Started model dbt_workshop_bblah_a6f145.stg_customers
+16:17:55.685333 [debug]: Started rendering model dbt_workshop_bblah_a6f145.stg_customers
+16:17:55.686005 [error]: [JinjaError (dbt1501)]: Failed to render SQL not a key type: Source not found for source name: Jaffle_shop, table name: customer
+(in models/staging/stg_customers.sql:6:6)
+  --> models/staging/stg_customers.sql:6:6
+16:17:55.686061 [debug]: Finished rendering [  0.00s] model dbt_workshop_bblah_a6f145.stg_customers [error]
+16:17:55.686118 [info ]: Started analyzing (5 nodes)
+16:17:55.686131 [debug]: Started analyzing model dbt_workshop_bblah_a6f145.stg_customers
+16:17:55.686150 [debug]: Finished analyzing [  0.00s] model dbt_workshop_bblah_a6f145.stg_customers [skipped]
+16:17:55.686169 [info ]:     Failed model dbt_workshop_bblah_a6f145.stg_customers (view) [2 of 5 in 0.00s]
+16:17:55.686234 [debug]: Compiled SQL for node model.fast_track_to_dbt.stg_orders at target/.lsp/compiled/fast_track_to_dbt/models/staging/stg_orders.sql
+16:17:55.686337 [debug]: Finished rendering [  0.00s] model dbt_workshop_bblah_a6f145.stg_orders [success]
+16:17:55.686382 [debug]: Started analyzing model dbt_workshop_bblah_a6f145.stg_orders
+16:17:55.686935 [error]: [DbDriverFailed (dbt1308)]: [Snowflake] AdbcDatabaseNew: Go panicked, driver is in unknown state
+16:17:55.687012 [debug]: Finished analyzing [  0.00s] model dbt_workshop_bblah_a6f145.stg_orders [error]
+16:17:55.687043 [info ]:     Failed model dbt_workshop_bblah_a6f145.stg_orders (view) [1 of 5 in 0.00s]
+16:17:55.687201 [info ]: Started model dbt_workshop_bblah_a6f145.dim_customers
+16:17:55.687237 [debug]: Started rendering model dbt_workshop_bblah_a6f145.dim_customers
+16:17:55.687264 [debug]: Finished rendering [  0.00s] model dbt_workshop_bblah_a6f145.dim_customers [skipped]
+16:17:55.687282 [debug]: Started analyzing model dbt_workshop_bblah_a6f145.dim_customers
+16:17:55.687298 [debug]: Finished analyzing [  0.00s] model dbt_workshop_bblah_a6f145.dim_customers [skipped]
+16:17:55.687304 [info ]:    Skipped model dbt_workshop_bblah_a6f145.dim_customers (table) [3 of 5]
+16:17:55.687322 [info ]: Started model dbt_workshop_bblah_a6f145.fct_orders
+16:17:55.687334 [debug]: Started rendering model dbt_workshop_bblah_a6f145.fct_orders
+16:17:55.687344 [debug]: Finished rendering [  0.00s] model dbt_workshop_bblah_a6f145.fct_orders [skipped]
+16:17:55.687352 [debug]: Started analyzing model dbt_workshop_bblah_a6f145.fct_orders
+16:17:55.687361 [debug]: Finished analyzing [  0.00s] model dbt_workshop_bblah_a6f145.fct_orders [skipped]
+16:17:55.687365 [info ]:    Skipped model dbt_workshop_bblah_a6f145.fct_orders (table) [4 of 5]
+16:17:55.687375 [info ]: Started model dbt_workshop_bblah_a6f145.customer_order_rankings
+16:17:55.687384 [debug]: Started rendering model dbt_workshop_bblah_a6f145.customer_order_rankings
+16:17:55.687391 [debug]: Finished rendering [  0.00s] model dbt_workshop_bblah_a6f145.customer_order_rankings [skipped]
+16:17:55.687397 [info ]: Finished rendering [  0.00s] (5 nodes, 3 skipped, 1 errors)
+16:17:55.687407 [debug]: Started analyzing model dbt_workshop_bblah_a6f145.customer_order_rankings
+16:17:55.687414 [debug]: Finished analyzing [  0.00s] model dbt_workshop_bblah_a6f145.customer_order_rankings [skipped]
+16:17:55.687421 [info ]: Finished analyzing [  0.00s] (5 nodes, 4 skipped, 1 errors)
+16:17:55.687425 [info ]:    Skipped model dbt_workshop_bblah_a6f145.customer_order_rankings (table) [5 of 5]
+16:17:55.691967 [info ]: Started scheduling
+16:17:55.692016 [info ]: Finished scheduling [  0.00s]
+16:17:55.692179 [info ]: Cached model count updated: 5 models (accurate)
+16:17:55.692844 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 2 errors for target 'default' [35ms]
+Processed: 5 models
+Summary: 5 total | 2 error | 3 skipped
+16:18:16.106054 [debug]: Ignoring unsupported LSP notification
+==================== 2026-12-21T16:18:33.695044Z | e7a7b1e4-bf92-41e3-9649-40fc4242d037 ====================
+16:18:33.695105 [info ]: Started loading project
+16:18:33.695412 [info ]: Loading ~/.dbt/profiles.yml
+16:18:33.698239 [info ]: Finished loading project [  0.00s]
+==================== 2026-12-21T16:18:33.699326Z | 0ae9acd5-1d0a-4ae1-9767-3447b41b3084 ====================
+16:18:33.699358 [info ]: Started loading project
+16:18:33.699537 [info ]: Loading ~/.dbt/profiles.yml
+16:18:33.708499 [debug]:    Started loading packages
+16:18:33.709253 [debug]:     Loaded [  0.00s] packages
+16:18:33.709921 [info ]: Finished loading project [  0.01s]
+16:18:33.710075 [info ]: Started parsing (6 nodes)
+16:18:33.733978 [debug]: Finished parsing models/staging/_sources.yml [  0.00s]
+16:18:33.734310 [debug]:    Started building model nodes
+16:18:33.734343 [debug]:   Finished [  0.00s] building model nodes
+16:18:33.734348 [debug]:    Started building model nodes
+16:18:33.734375 [debug]:   Finished [  0.00s] building model nodes
+16:18:33.734771 [debug]:    Started resolving data tests
+16:18:33.734807 [debug]:   Finished [  0.00s] resolving data tests
+16:18:33.734870 [debug]:    Started resolving data tests
+16:18:33.734876 [debug]: Finished parsing models/marts/customer_order_rankings.sql [  0.00s]
+16:18:33.734915 [debug]:   Finished [  0.00s] resolving data tests
+16:18:33.735311 [debug]: Finished parsing models/marts/dim_customers.sql [  0.00s]
+16:18:33.735985 [debug]: Finished parsing models/marts/fct_orders.sql [  0.00s]
+16:18:33.736287 [debug]: Finished parsing models/staging/stg_customers.sql [  0.00s]
+16:18:33.736623 [debug]:    Started building model nodes
+16:18:33.738308 [debug]:   Finished [  0.00s] building model nodes
+16:18:33.738663 [debug]:    Started resolving data tests
+16:18:33.738693 [debug]:   Finished [  0.00s] resolving data tests
+16:18:33.738797 [debug]: Finished parsing models/staging/stg_orders.sql [  0.00s]
+16:18:33.739669 [debug]:    Started typechecking macros
+16:18:33.820662 [debug]:   Finished [  0.08s] typechecking macros
+16:18:33.820773 [error]: [DependencyNotFound (dbt1048)]: Source 'Jaffle_shop.customers' not found in project. Searched for 'fast_track_to_dbt.Jaffle_shop.customers, Jaffle_shop.customers'
+  --> models/staging/stg_customers.sql:6:6
+16:18:33.821737 [info ]: Finished parsing [  0.11s] (6 nodes, 0 skipped, 0 errors)
+16:18:33.821921 [info ]: Cached model count updated: 5 models (estimate)
+16:18:33.821934 [info ]: Cached model count updated: 5 models (accurate)
+16:18:33.821959 [info ]: Started scheduling
+16:18:33.822010 [info ]: Finished scheduling [  0.00s]
+16:18:33.822024 [debug]: Compilation - 1 nodes selected: {"model.fast_track_to_dbt.stg_customers"}
+16:18:33.822042 [info ]: Started scheduling
+16:18:33.822075 [info ]: Finished scheduling [  0.00s]
+16:18:33.822135 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "RAW", schema: "JAFFLE_SHOP", table: "ORDERS" }) and interval: None
+16:18:33.822821 [info ]: Started building task graph
+16:18:33.822857 [info ]: Finished building task graph [  0.00s]
+16:18:33.826577 [info ]: Started rendering (1 nodes)
+16:18:33.826601 [info ]: Started model dbt_workshop_bblah_a6f145.stg_customers
+16:18:33.826614 [debug]: Started rendering model dbt_workshop_bblah_a6f145.stg_customers
+16:18:33.827245 [error]: [JinjaError (dbt1501)]: Failed to render SQL not a key type: Source not found for source name: Jaffle_shop, table name: customers
+(in models/staging/stg_customers.sql:6:6)
+  --> models/staging/stg_customers.sql:6:6
+16:18:33.827325 [debug]: Finished rendering [  0.00s] model dbt_workshop_bblah_a6f145.stg_customers [error]
+16:18:33.827350 [info ]: Finished rendering [  0.00s] (1 nodes, 0 skipped, 1 errors)
+16:18:33.827381 [info ]: Started analyzing (1 nodes)
+16:18:33.827395 [debug]: Started analyzing model dbt_workshop_bblah_a6f145.stg_customers
+16:18:33.827425 [debug]: Finished analyzing [  0.00s] model dbt_workshop_bblah_a6f145.stg_customers [skipped]
+16:18:33.827439 [info ]: Finished analyzing [  0.00s] (1 nodes, 1 skipped, 0 errors)
+16:18:33.827462 [info ]:     Failed model dbt_workshop_bblah_a6f145.stg_customers (view) [1 of 1 in 0.00s]
+16:18:33.832276 [info ]: Started scheduling
+16:18:33.832325 [info ]: Finished scheduling [  0.00s]
+16:18:33.832432 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 2 errors for target 'default' [133ms]
+Processed: 1 model
+Summary: 1 total | 1 error
+16:18:33.832501 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'default' [137ms]
+16:18:33.832549 [info ]: Cached model count updated: 5 models (accurate)
+==================== 2026-12-21T16:18:35.357041Z | 7c0f6258-5dd3-4287-8fe2-1033ab4829db ====================
+16:18:35.357106 [info ]: Started loading project
+16:18:35.357425 [info ]: Loading ~/.dbt/profiles.yml
+16:18:35.359927 [info ]: Finished loading project [  0.00s]
+16:18:35.374653 [info ]: Cached model count updated: 5 models (estimate)
+16:18:35.374674 [info ]: Cached model count updated: 5 models (accurate)
+16:18:35.374704 [info ]: Started scheduling
+16:18:35.374785 [info ]: Finished scheduling [  0.00s]
+16:18:35.374804 [debug]: Compilation - 5 nodes selected: {"model.fast_track_to_dbt.customer_order_rankings", "model.fast_track_to_dbt.dim_customers", "model.fast_track_to_dbt.fct_orders", "model.fast_track_to_dbt.stg_customers", "model.fast_track_to_dbt.stg_orders"}
+16:18:35.376099 [info ]: Started building task graph
+16:18:35.376162 [info ]: Finished building task graph [  0.00s]
+16:18:35.379865 [info ]: Started rendering (5 nodes)
+16:18:35.379889 [info ]: Started model dbt_workshop_bblah_a6f145.stg_orders
+16:18:35.379907 [debug]: Started rendering model dbt_workshop_bblah_a6f145.stg_orders
+16:18:35.379935 [info ]: Started model dbt_workshop_bblah_a6f145.stg_customers
+16:18:35.379947 [debug]: Started rendering model dbt_workshop_bblah_a6f145.stg_customers
+16:18:35.380570 [error]: [JinjaError (dbt1501)]: Failed to render SQL not a key type: Source not found for source name: Jaffle_shop, table name: customers
+(in models/staging/stg_customers.sql:6:6)
+  --> models/staging/stg_customers.sql:6:6
+16:18:35.380616 [debug]: Finished rendering [  0.00s] model dbt_workshop_bblah_a6f145.stg_customers [error]
+16:18:35.380665 [info ]: Started analyzing (5 nodes)
+16:18:35.380678 [debug]: Started analyzing model dbt_workshop_bblah_a6f145.stg_customers
+16:18:35.380703 [debug]: Finished analyzing [  0.00s] model dbt_workshop_bblah_a6f145.stg_customers [skipped]
+16:18:35.380698 [debug]: Compiled SQL for node model.fast_track_to_dbt.stg_orders at target/.lsp/compiled/fast_track_to_dbt/models/staging/stg_orders.sql
+16:18:35.380717 [info ]:     Failed model dbt_workshop_bblah_a6f145.stg_customers (view) [2 of 5 in 0.00s]
+16:18:35.380820 [debug]: Finished rendering [  0.00s] model dbt_workshop_bblah_a6f145.stg_orders [success]
+16:18:35.380875 [debug]: Started analyzing model dbt_workshop_bblah_a6f145.stg_orders
+16:18:35.381400 [error]: [DbDriverFailed (dbt1308)]: [Snowflake] AdbcDatabaseNew: Go panicked, driver is in unknown state
+16:18:35.381472 [debug]: Finished analyzing [  0.00s] model dbt_workshop_bblah_a6f145.stg_orders [error]
+16:18:35.381500 [info ]:     Failed model dbt_workshop_bblah_a6f145.stg_orders (view) [1 of 5 in 0.00s]
+16:18:35.381597 [info ]: Started model dbt_workshop_bblah_a6f145.fct_orders
+16:18:35.381625 [debug]: Started rendering model dbt_workshop_bblah_a6f145.fct_orders
+16:18:35.381683 [debug]: Finished rendering [  0.00s] model dbt_workshop_bblah_a6f145.fct_orders [skipped]
+16:18:35.381703 [debug]: Started analyzing model dbt_workshop_bblah_a6f145.fct_orders
+16:18:35.381734 [debug]: Finished analyzing [  0.00s] model dbt_workshop_bblah_a6f145.fct_orders [skipped]
+16:18:35.381743 [info ]:    Skipped model dbt_workshop_bblah_a6f145.fct_orders (table) [3 of 5]
+16:18:35.381765 [info ]: Started model dbt_workshop_bblah_a6f145.dim_customers
+16:18:35.381777 [debug]: Started rendering model dbt_workshop_bblah_a6f145.dim_customers
+16:18:35.381790 [debug]: Finished rendering [  0.00s] model dbt_workshop_bblah_a6f145.dim_customers [skipped]
+16:18:35.381804 [debug]: Started analyzing model dbt_workshop_bblah_a6f145.dim_customers
+16:18:35.381818 [debug]: Finished analyzing [  0.00s] model dbt_workshop_bblah_a6f145.dim_customers [skipped]
+16:18:35.381825 [info ]:    Skipped model dbt_workshop_bblah_a6f145.dim_customers (table) [4 of 5]
+16:18:35.381846 [info ]: Started model dbt_workshop_bblah_a6f145.customer_order_rankings
+16:18:35.381857 [debug]: Started rendering model dbt_workshop_bblah_a6f145.customer_order_rankings
+16:18:35.381867 [debug]: Finished rendering [  0.00s] model dbt_workshop_bblah_a6f145.customer_order_rankings [skipped]
+16:18:35.381882 [info ]: Finished rendering [  0.00s] (5 nodes, 3 skipped, 1 errors)
+16:18:35.381891 [debug]: Started analyzing model dbt_workshop_bblah_a6f145.customer_order_rankings
+16:18:35.381907 [debug]: Finished analyzing [  0.00s] model dbt_workshop_bblah_a6f145.customer_order_rankings [skipped]
+16:18:35.381919 [info ]: Finished analyzing [  0.00s] (5 nodes, 4 skipped, 1 errors)
+16:18:35.381925 [info ]:    Skipped model dbt_workshop_bblah_a6f145.customer_order_rankings (table) [5 of 5]
+16:18:35.388396 [info ]: Started scheduling
+16:18:35.388461 [info ]: Finished scheduling [  0.00s]
+16:18:35.388816 [info ]: Cached model count updated: 5 models (accurate)
+16:18:35.388781 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 2 errors for target 'default' [31ms]
+Processed: 5 models
+Summary: 5 total | 2 error | 3 skipped
+16:28:07.786074 [debug]: Ignoring unsupported LSP notification
+16:28:16.916252 [debug]: Ignoring unsupported LSP notification
+16:28:28.226115 [debug]: Ignoring unsupported LSP notification
+16:28:30.016307 [debug]: Ignoring unsupported LSP notification
