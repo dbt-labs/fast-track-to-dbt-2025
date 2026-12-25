@@ -1,0 +1,106 @@
+==================== 2026-12-25T17:08:40.923693Z | 00000000-0000-0000-0000-000000000000 ====================
+==================== 2026-12-25T17:08:40.923887Z | 1e983ce2-859d-421a-a69e-fe548e34b073 ====================
+17:08:40.923922 [info ]: Starting dbt LSP server
+17:08:40.923951 [info ]: Connecting to LSP client on port 40833
+17:08:40.924241 [info ]: Successfully connected to LSP client
+17:08:40.924272 [info ]: Creating LSP service...
+17:08:40.925145 [info ]: Creating LSP server...
+17:08:40.925157 [info ]: Starting LSP server...
+==================== 2026-12-25T17:08:41.230238Z | 59150999-8332-46c6-bb38-7c9871a538ad ====================
+17:08:41.230369 [info ]: Started loading project
+17:08:41.231021 [info ]: Loading ~/.dbt/profiles.yml
+17:08:41.241277 [debug]:    Started loading packages
+17:08:41.242284 [debug]:     Loaded [  0.00s] packages
+17:08:41.243299 [info ]: Finished loading project [  0.01s]
+17:08:41.243569 [info ]: Started parsing (5 nodes)
+17:08:41.279679 [debug]: Finished parsing models/staging/_sources.yml [  0.00s]
+17:08:41.280022 [debug]:    Started building model nodes
+17:08:41.280023 [debug]:    Started building model nodes
+17:08:41.280048 [debug]:   Finished [  0.00s] building model nodes
+17:08:41.280075 [debug]:   Finished [  0.00s] building model nodes
+17:08:41.280477 [debug]:    Started resolving data tests
+17:08:41.280508 [debug]:   Finished [  0.00s] resolving data tests
+17:08:41.280550 [debug]:    Started resolving data tests
+17:08:41.280580 [debug]:   Finished [  0.00s] resolving data tests
+17:08:41.280639 [debug]: Finished parsing models/marts/dim_customers.sql [  0.00s]
+17:08:41.281251 [debug]: Finished parsing models/marts/fct_orders.sql [  0.00s]
+17:08:41.281581 [debug]: Finished parsing models/staging/stg_customers.sql [  0.00s]
+17:08:41.281871 [debug]:    Started building model nodes
+17:08:41.283235 [debug]:   Finished [  0.00s] building model nodes
+17:08:41.283787 [debug]:    Started resolving data tests
+17:08:41.283816 [debug]:   Finished [  0.00s] resolving data tests
+17:08:41.283893 [debug]: Finished parsing models/staging/stg_orders.sql [  0.00s]
+17:08:41.284805 [debug]:    Started typechecking macros
+17:08:41.365399 [debug]:   Finished [  0.08s] typechecking macros
+17:08:41.365679 [warn ]: [UnusedResourceConfigPath (dbt1097)]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.my_new_project.example
+17:08:41.366747 [info ]: Finished parsing [  0.12s] (5 nodes, 0 skipped, 0 errors)
+17:08:41.367071 [info ]: Cached model count updated: 4 models (estimate)
+17:08:41.367089 [info ]: Cached model count updated: 4 models (accurate)
+17:08:41.367156 [info ]: Started scheduling
+17:08:41.367231 [info ]: Finished scheduling [  0.00s]
+17:08:41.367244 [debug]: Compilation - 0 nodes selected: {}
+17:08:41.367283 [warn ]: [NoNodesForSelectionCriteria (dbt1092)]: The selection criterion '' does not match any enabled nodes
+17:08:41.367299 [warn ]: [NoNodesSelected (dbt1601)]: Nothing to do. Try checking your model configs and model specification args
+17:08:41.367309 [info ]: Started scheduling
+17:08:41.367346 [info ]: Finished scheduling [  0.00s]
+17:08:41.370299 [info ]: Started building task graph
+17:08:41.370337 [info ]: Finished building task graph [  0.00s]
+17:08:41.376728 [info ]: Started scheduling
+17:08:41.376764 [info ]: Finished scheduling [  0.00s]
+17:08:41.376864 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 3 warnings for target 'default' [146ms]
+17:08:41.376964 [info ]: Cached model count updated: 4 models (accurate)
+==================== 2026-12-25T17:08:42.867738Z | d3733265-80d2-46cc-bc3a-89a42f835013 ====================
+17:08:42.867835 [info ]: Started loading project
+17:08:42.868170 [info ]: Loading ~/.dbt/profiles.yml
+17:08:42.871172 [info ]: Finished loading project [  0.00s]
+17:08:42.895732 [info ]: Cached model count updated: 4 models (estimate)
+17:08:42.895756 [info ]: Cached model count updated: 4 models (accurate)
+17:08:42.895781 [info ]: Started scheduling
+17:08:42.895832 [info ]: Finished scheduling [  0.00s]
+17:08:42.895848 [debug]: Compilation - 4 nodes selected: {"model.my_new_project.dim_customers", "model.my_new_project.fct_orders", "model.my_new_project.stg_customers", "model.my_new_project.stg_orders"}
+17:08:42.897127 [info ]: Started building task graph
+17:08:42.897201 [info ]: Finished building task graph [  0.00s]
+17:08:42.898368 [info ]: Started rendering (4 nodes)
+17:08:42.898396 [info ]: Started model dbt_workshop_rrrrr_aca8f7.stg_orders
+17:08:42.898425 [debug]: Started rendering model dbt_workshop_rrrrr_aca8f7.stg_orders
+17:08:42.898463 [info ]: Started model dbt_workshop_rrrrr_aca8f7.stg_customers
+17:08:42.898474 [debug]: Started rendering model dbt_workshop_rrrrr_aca8f7.stg_customers
+17:08:42.898482 [info ]: Started model dbt_workshop_rrrrr_aca8f7.fct_orders
+17:08:42.898490 [debug]: Started rendering model dbt_workshop_rrrrr_aca8f7.fct_orders
+17:08:42.898498 [info ]: Started model dbt_workshop_rrrrr_aca8f7.dim_customers
+17:08:42.898507 [debug]: Started rendering model dbt_workshop_rrrrr_aca8f7.dim_customers
+17:08:42.899796 [debug]: Compiled SQL for node model.my_new_project.stg_orders at target/.lsp/compiled/my_new_project/models/staging/stg_orders.sql
+17:08:42.899796 [debug]: Compiled SQL for node model.my_new_project.dim_customers at target/.lsp/compiled/my_new_project/models/marts/dim_customers.sql
+17:08:42.899790 [debug]: Compiled SQL for node model.my_new_project.fct_orders at target/.lsp/compiled/my_new_project/models/marts/fct_orders.sql
+17:08:42.899790 [debug]: Compiled SQL for node model.my_new_project.stg_customers at target/.lsp/compiled/my_new_project/models/staging/stg_customers.sql
+17:08:42.899916 [debug]: Finished rendering [  0.00s] model dbt_workshop_rrrrr_aca8f7.stg_orders [success]
+17:08:42.899971 [info ]: Started analyzing (4 nodes)
+17:08:42.899989 [debug]: Started analyzing model dbt_workshop_rrrrr_aca8f7.stg_orders
+17:08:42.900031 [debug]: Finished rendering [  0.00s] model dbt_workshop_rrrrr_aca8f7.dim_customers [success]
+17:08:42.900046 [debug]: Started analyzing model dbt_workshop_rrrrr_aca8f7.dim_customers
+17:08:42.900069 [debug]: Finished rendering [  0.00s] model dbt_workshop_rrrrr_aca8f7.fct_orders [success]
+17:08:42.900083 [debug]: Started analyzing model dbt_workshop_rrrrr_aca8f7.fct_orders
+17:08:42.900105 [debug]: Finished rendering [  0.00s] model dbt_workshop_rrrrr_aca8f7.stg_customers [success]
+17:08:42.900117 [info ]: Finished rendering [  0.00s] (4 nodes, 0 skipped, 0 errors)
+17:08:42.900124 [debug]: Started analyzing model dbt_workshop_rrrrr_aca8f7.stg_customers
+17:08:42.906220 [debug]: Finished analyzing [  0.01s] model dbt_workshop_rrrrr_aca8f7.stg_customers [success]
+17:08:42.906242 [info ]:  Succeeded model dbt_workshop_rrrrr_aca8f7.stg_customers (view) [2 of 4 in 0.01s]
+17:08:42.906264 [debug]: Finished analyzing [  0.01s] model dbt_workshop_rrrrr_aca8f7.stg_orders [success]
+17:08:42.906306 [info ]:  Succeeded model dbt_workshop_rrrrr_aca8f7.stg_orders (view) [1 of 4 in 0.01s]
+17:08:42.908473 [debug]: Finished analyzing [  0.01s] model dbt_workshop_rrrrr_aca8f7.fct_orders [success]
+17:08:42.908509 [info ]:  Succeeded model dbt_workshop_rrrrr_aca8f7.fct_orders (view) [3 of 4 in 0.01s]
+17:08:42.914795 [debug]: Finished analyzing [  0.01s] model dbt_workshop_rrrrr_aca8f7.dim_customers [success]
+17:08:42.914829 [info ]: Finished analyzing [  0.01s] (4 nodes, 0 skipped, 0 errors)
+17:08:42.914840 [info ]:  Succeeded model dbt_workshop_rrrrr_aca8f7.dim_customers (view) [4 of 4 in 0.01s]
+17:08:42.920264 [info ]: Started scheduling
+17:08:42.920315 [info ]: Finished scheduling [  0.00s]
+17:08:42.920418 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'default' [52ms]
+Processed: 4 models
+Summary: 4 total | 4 success
+17:08:42.920517 [info ]: Cached model count updated: 4 models (accurate)
