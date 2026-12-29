@@ -1,18 +1,28 @@
 sources:
   - name: jaffle_shop
-    description: This is a replica of the Postgres database used by our app
+    description: |-
+      Replica of the Postgres database used by the Jaffle Shop app. It supplies customer and order records to the staging models.
+
+      The replica is a copy of production, minus the stage fright.
     database: raw
     schema: jaffle_shop
     tables:
       - name: customers
-        description: One record per customer.
+        description: |-
+          One record per customer. The staging model uses the source ID and the customer's first and last names.
+
+          The customer table is great with names but terrible at small talk.
         columns:
           - name: id 
             data_tests:
               - unique
               - not_null
       - name: orders
-        description: One record per order. Includes cancelled and deleted orders.
+        description: |-
+          One record per order, including cancelled and deleted orders. The staging model uses the order ID, customer ID, order date, and status.
+
+          An order walked into a SQL query and asked to be taken to the next course.
+
         columns:
           - name: id
             data_tests:

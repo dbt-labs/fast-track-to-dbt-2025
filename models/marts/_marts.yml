@@ -1,12 +1,21 @@
 models:
   - name: dim_customers
+    description: |-
+      One row per customer, with their name, first and most recent order dates, and total order count. Customers with no orders are included with a count of zero and null order dates.
+
+      I told a SQL joke at the customer meetup, but nobody joined in.
     columns:
       - name: customer_id
+        description: primary key for the dim_customers model
         data_tests:
           - unique
           - not_null
 
   - name: fct_orders
+    description: |-
+      One row per order, with the customer ID, order date, and order status. Use it to count orders and track order activity over time.
+
+      I ordered a database joke, but it’s still processing.
     columns:
       - name: order_id
         data_tests:
@@ -20,6 +29,10 @@ models:
                 field: customer_id
 
   - name: customer_order_rankings
+    description: |-
+      One row per customer, ranked by total order count from highest to lowest. Customers with no orders are included; customers with the same count share a rank, and the next rank has no gap.
+
+      Two customers tied for first, so second place still had an opening.
     columns:
       - name: customer_id
         data_tests:
