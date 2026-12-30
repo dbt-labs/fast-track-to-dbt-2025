@@ -1,0 +1,11 @@
+models:
+  - name: stg_customers
+    description: >-
+      One row per Jaffle Shop customer. Renames the source ID to `customer_id`
+      for joins to orders and provides first and last names for `dim_customers`.
+
+  - name: stg_orders
+    description: >-
+      One row per Jaffle Shop order. Renames the source order and user IDs to
+      `order_id` and `customer_id`, and passes through the order date and status
+      for downstream marts. All source orders are retained without filtering.

@@ -1,0 +1,23 @@
+models:
+  - name: fct_orders
+    description: >-
+      One row per Jaffle Shop order for analyzing order volume by customer,
+      date, or status. Includes all rows from `stg_orders` with no status filter.
+    columns:
+      - name: status
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['completed', 'placed', 'return_pending', 'returned', 'shipped']
+
+  - name: dim_customers
+    description: >-
+      One row per Jaffle Shop customer, combining names with first and most
+      recent order dates and a lifetime order count across all statuses.
+      Customers with no orders have a zero count and null order dates.
+
+  - name: customer_order_rankings
+    description: >-
+      One row per Jaffle Shop customer, ranked from most to fewest distinct
+      orders across all statuses. Customers with no orders are included with a
+      count of zero. Ties share a rank, with no gaps between ranks.
